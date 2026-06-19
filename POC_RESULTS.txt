@@ -1,0 +1,28 @@
+No files changed, compilation skipped
+
+Ran 2 tests for test/KilnFrontrun.t.sol:KilnFrontrunTest
+[PASS] test_frontrun_exitRequest_forcesFullTaxOnPrincipal() (gas: 269416)
+[PASS] test_victimExitRequestFirst_keepsExemption() (gas: 310261)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 1.47ms (388.82µs CPU time)
+
+Ran 12 tests for test/KilnExploit.t.sol:KilnExploitTest
+[PASS] testFuzz_dispatchAccounting(uint96) (runs: 256, μ: 378370, ~: 382489)
+[PASS] test_authorizedFeeRecipient_blocks_third_party() (gas: 5956771)
+[PASS] test_deposit_sets_withdrawer() (gas: 209113)
+[PASS] test_directDispatch_griefing_toggleWithdrawn() (gas: 463607)
+[PASS] test_elTipsFrozen_afterKeyRemoval() (gas: 192709)
+[PASS] test_exitExemption_commissionAvoidance() (gas: 364659)
+[PASS] test_initSquatting_impossible() (gas: 435060)
+[PASS] test_permissionlessWithdraw_burnsExitExemption() (gas: 513736)
+[PASS] test_permissionlessWithdraw_noTheft() (gas: 426236)
+[PASS] test_pubKeyLength_malleability() (gas: 143817)
+[PASS] test_reentrancy_noCrossUserTheft() (gas: 875657)
+[PASS] test_removedUnfundedKey_cannotDispatch() (gas: 92009)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 38.46ms (47.04ms CPU time)
+
+Ran 2 tests for test/KilnForkLive.t.sol:KilnForkLiveTest
+[PASS] test_liveValidator_principalOnUndeployedClone() (gas: 38125)
+[PASS] test_liveValidator_withdrawerKeepsPrincipalExemption() (gas: 222569)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 6.69s (8.36s CPU time)
+
+Ran 3 test suites in 6.69s (6.73s CPU time): 16 tests passed, 0 failed, 0 skipped (16 total tests)
