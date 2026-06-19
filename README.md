@@ -1,4 +1,4 @@
-# Kiln V1 — FeeRecipient Exemption Grief PoC
+# Kiln V1  FeeRecipient Exemption Grief PoC
 
 **Finding:** Permissionless `FeeRecipient.withdraw()` lets third parties burn users' one-shot CL principal commission exemption.
 
